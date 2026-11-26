@@ -12,7 +12,7 @@
 
 </div>
 
----
+--- 
 
 ## Pick a setup path
 
@@ -53,7 +53,7 @@ open http://localhost:3000                         # frontend (make dev only)
 
 ```bash
 make dev BUILD=0
-# or
+#  or
 make dev-api BUILD=0
 ```
 
